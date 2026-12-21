@@ -4,7 +4,7 @@
 @section('isi')
 <h3 class="mb-3">Daftar Event</h3>
 
-<form action="{{ route('event.index') }}" method="GET" class="row g-2 mb-4">
+<form action="{{ route('event.index') }}" method="GET" class="row g-2 mb-4 align-items-center">
     <div class="col-md-5">
         <input type="text" name="cari" value="{{ request('cari') }}"
                class="form-control" placeholder="Cari judul event...">
