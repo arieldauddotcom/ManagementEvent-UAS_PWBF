@@ -139,8 +139,8 @@ Setelah menjalankan `php artisan migrate --seed`, akun berikut tersedia untuk pe
 
 | Peran | Email | Password |
 | :--- | :--- | :--- |
-| **Admin** | `admin@test.aja` | `password` |
-| **User** | `user@test.aja` | `password` |
+| **Admin** | `admin@test.aja` | `admin1234` |
+| **User** | `user@test.aja` | `user1234` |
 
 ---
 
