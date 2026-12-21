@@ -70,18 +70,6 @@ Aplikasi web manajemen dan pendaftaran event berbasis **Laravel 12** untuk keper
 
 ---
 
-## Desain Database (ERD)
-
-Struktur tabel utama terdiri dari `user`, `kategori`, `event`, dan `registrasi`.
-
-![ERD Manajemen Event](docs/erd/erd-management-event.png)
-
-Berkas sumber ERD tersedia di folder [`docs/erd/`](docs/erd/):
-- [`erd-management-event.drawio`](docs/erd/erd-management-event.drawio)
-- [`erd-management-event.sql`](docs/erd/erd-management-event.sql)
-
----
-
 ## Teknologi yang Digunakan
 
 - **Backend**: PHP `^8.2`, Laravel `^12.0`
